@@ -1,8 +1,2 @@
-*.py
-*.csv
-*.yaml
-config.yaml
-scripts/
-__pycache__/
 .DS_Store
-README.md
+serve.json

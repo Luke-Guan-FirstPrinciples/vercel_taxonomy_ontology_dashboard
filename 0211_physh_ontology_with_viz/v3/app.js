@@ -35,7 +35,7 @@ const STATE = {
     filters: {
         facet: "all",
         discipline: "all",
-        minSupport: 10,
+        minSupport: 20,
         search: "",
         relations: new Set(["STUDIES", "EXHIBITS", "MEASURES", "PROBES"]),
     },
